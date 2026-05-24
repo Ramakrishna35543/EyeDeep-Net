@@ -125,7 +125,7 @@ The project uses Convolutional Neural Networks (CNNs) for retinal disease classi
 
 AI-powered retinal disease detection dashboard.
 
-<img width="100%" alt="Home Dashboard" src="https://github.com/user-attachments/assets/home-dashboard"/>
+<img width="100%" alt="Home Dashboard" src="https://github.com/user-attachments/assets/b2b060b8-c9cb-4831-911e-ca19e7fa0565" />
 
 ---
 
@@ -133,7 +133,7 @@ AI-powered retinal disease detection dashboard.
 
 Upload retinal images and generate predictions.
 
-<img width="100%" alt="Prediction Page" src="https://github.com/user-attachments/assets/prediction-page"/>
+<img width="100%" alt="Prediction Page" src="https://github.com/user-attachments/assets/8f7e53e5-7d74-4d74-9b3d-prediction" />
 
 ---
 
@@ -141,7 +141,7 @@ Upload retinal images and generate predictions.
 
 Detailed AI-generated medical analysis report.
 
-<img width="100%" alt="Analysis Report" src="https://github.com/user-attachments/assets/analysis-report"/>
+<img width="100%" alt="Analysis Report" src="https://github.com/user-attachments/assets/7c95f0f0-6f63-4a7a-8c14-analysis" />
 
 ---
 
@@ -149,7 +149,7 @@ Detailed AI-generated medical analysis report.
 
 Visual explanation heatmap showing AI attention regions.
 
-<img width="100%" alt="Heatmap" src="https://github.com/user-attachments/assets/heatmap-view"/>
+<img width="100%" alt="Heatmap" src="https://github.com/user-attachments/assets/f4fbd1c0-heatmap-visualization" />
 
 ---
 
@@ -157,7 +157,15 @@ Visual explanation heatmap showing AI attention regions.
 
 Neural network processing and initialization screen.
 
-<img width="100%" alt="Processing" src="https://github.com/user-attachments/assets/processing-screen"/>
+<img width="100%" alt="Processing Screen" src="https://github.com/user-attachments/assets/processing-screen-ai" />
+
+---
+
+## 📈 Admin Dashboard
+
+Analytics dashboard for monitoring predictions and system performance.
+
+<img width="100%" alt="Admin Dashboard" src="https://github.com/user-attachments/assets/admin-dashboard-view" />
 
 ---
 
