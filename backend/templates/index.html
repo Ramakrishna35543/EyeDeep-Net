@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EyeDeep-Net | Retinal Disease Diagnosis</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-eye"></i>
+                    <h1>EyeDeep-Net</h1>
+                </div>
+                <p class="subtitle">Multi-Class Retinal Disease Diagnosis using Deep Neural Networks</p>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Upload Section -->
+            <div class="upload-section" id="uploadSection">
+                <div class="upload-card">
+                    <div class="upload-icon">
+                        <i class="fas fa-cloud-upload-alt"></i>
+                    </div>
+                    <h2>Upload Retinal Image</h2>
+                    <p class="upload-description">Upload a retinal fundus image for AI-powered diagnosis</p>
+                    
+                    <form id="uploadForm" enctype="multipart/form-data">
+                        <div class="file-input-wrapper">
+                            <input type="file" id="imageInput" name="image" accept="image/*" required>
+                            <label for="imageInput" class="file-label">
+                                <i class="fas fa-image"></i>
+                                <span class="file-text">Choose Image</span>
+                            </label>
+                        </div>
+                        
+                        <div class="image-preview" id="imagePreview" style="display: none;">
+                            <img id="previewImg" src="" alt="Preview">
+                            <button type="button" class="remove-image" id="removeImage">
+                                <i class="fas fa-times"></i>
+                            </button>
+                        </div>
+                        
+                        <button type="submit" class="predict-btn" id="predictBtn">
+                            <i class="fas fa-stethoscope"></i>
+                            <span>Analyze Image</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Loading Section -->
+            <div class="loading-section" id="loadingSection" style="display: none;">
+                <div class="loading-card">
+                    <div class="spinner"></div>
+                    <h3>Analyzing Retinal Image...</h3>
+                    <p>Our AI model is processing your image</p>
+                </div>
+            </div>
+
+            <!-- Results Section -->
+            <div class="results-section" id="resultsSection" style="display: none;">
+                <div class="results-card">
+                    <div class="result-header">
+                        <h2>Diagnosis Results</h2>
+                        <button class="close-results" id="closeResults">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="result-image-container">
+                        <img id="resultImage" src="" alt="Analyzed Image">
+                    </div>
+                    
+                    <div class="prediction-result">
+                        <div class="prediction-badge" id="predictionBadge">
+                            <span class="badge-label">Predicted Condition</span>
+                            <span class="badge-value" id="predictionValue"></span>
+                        </div>
+                        <div class="confidence-meter">
+                            <div class="confidence-label">
+                                <span>Confidence Level</span>
+                                <span id="confidenceValue" class="confidence-percentage"></span>
+                            </div>
+                            <div class="confidence-bar">
+                                <div class="confidence-fill" id="confidenceFill"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Detailed Probabilities -->
+                    <div class="probabilities-section">
+                        <h3>Detailed Analysis</h3>
+                        <div class="probabilities-grid" id="probabilitiesGrid">
+                            <!-- Probabilities will be inserted here -->
+                        </div>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="action-buttons">
+                        <button class="action-btn secondary" id="analyzeAnother">
+                            <i class="fas fa-redo"></i>
+                            Analyze Another Image
+                        </button>
+                        <button class="action-btn primary" id="downloadReport">
+                            <i class="fas fa-download"></i>
+                            Download Report
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2024 EyeDeep-Net. AI-Powered Retinal Disease Diagnosis System.</p>
+            <p class="disclaimer">This tool is for research purposes only. Please consult a medical professional for clinical diagnosis.</p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
+
+
+

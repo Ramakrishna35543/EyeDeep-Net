@@ -1,0 +1,6 @@
+Dataset/
+SelectedImages/
+testImages/
+.ipynb_checkpoints/
+*.npy
+*.h5

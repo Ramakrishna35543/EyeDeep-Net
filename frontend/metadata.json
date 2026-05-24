@@ -1,0 +1,5 @@
+{
+  "name": "DeepDiabetic - Eye Disease Identification",
+  "description": "A deep learning-powered diagnostic tool for identifying and grading diabetic retinopathy from fundus images using Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
