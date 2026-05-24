@@ -132,8 +132,7 @@ AI-powered retinal disease detection dashboard.
 ## 🔍 Prediction Page
 
 Upload retinal images and generate predictions.
-
-<img width="100%" alt="Prediction Page" src="https://github.com/user-attachments/assets/8f7e53e5-7d74-4d74-9b3d-prediction" />
+<img width="1720" height="656" alt="Screenshot 2026-05-24 200259" src="https://github.com/user-attachments/assets/c237c5c8-823e-4002-96a4-87a97faacab2" />
 
 ---
 
@@ -141,7 +140,7 @@ Upload retinal images and generate predictions.
 
 Detailed AI-generated medical analysis report.
 
-<img width="100%" alt="Analysis Report" src="https://github.com/user-attachments/assets/7c95f0f0-6f63-4a7a-8c14-analysis" />
+<img width="1720" height="656" alt="Screenshot 2026-05-24 200259" src="https://github.com/user-attachments/assets/0efd6d19-c7ad-4506-9cf2-45b550790621" />
 
 ---
 
@@ -149,7 +148,8 @@ Detailed AI-generated medical analysis report.
 
 Visual explanation heatmap showing AI attention regions.
 
-<img width="100%" alt="Heatmap" src="https://github.com/user-attachments/assets/f4fbd1c0-heatmap-visualization" />
+<img width="1760" height="645" alt="Screenshot 2026-05-24 200405" src="https://github.com/user-attachments/assets/207544e3-a275-443a-9800-e3f4bad08b26" />
+
 
 ---
 
@@ -157,7 +157,7 @@ Visual explanation heatmap showing AI attention regions.
 
 Neural network processing and initialization screen.
 
-<img width="100%" alt="Processing Screen" src="https://github.com/user-attachments/assets/processing-screen-ai" />
+<img width="1572" height="690" alt="Screenshot 2026-05-24 201432" src="https://github.com/user-attachments/assets/09c38a4e-0ec2-4001-b18e-cd50b6deb8d9" />
 
 ---
 
@@ -165,9 +165,9 @@ Neural network processing and initialization screen.
 
 Analytics dashboard for monitoring predictions and system performance.
 
-<img width="100%" alt="Admin Dashboard" src="https://github.com/user-attachments/assets/admin-dashboard-view" />
+<img width="1774" height="688" alt="Screenshot 2026-05-24 200427" src="https://github.com/user-attachments/assets/28849f22-a8f1-46ef-99a3-fe3332230bd3" />
 
----
+
 
 # 📌 Future Improvements
 
