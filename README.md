@@ -1,19 +1,23 @@
 # EyeDeep-Net 🩺👁️
 
-EyeDeep-Net is a Deep Learning based web application for detecting and classifying retinal eye diseases using fundus images.  
-The project combines a Flask backend with a React frontend to provide an interactive medical diagnostic interface.
+EyeDeep-Net is an AI-powered retinal disease detection system developed using Deep Learning and Computer Vision techniques.  
+The application helps analyze retinal fundus images and provides intelligent predictions using Convolutional Neural Networks (CNNs).
+
+This project combines a modern React frontend with a Flask + TensorFlow backend to deliver fast and accurate retinal image analysis.
 
 ---
 
 # 🚀 Features
 
-- Retinal disease prediction using Deep Learning
-- Multi-class eye disease classification
-- Image upload and analysis
-- Flask API backend
-- React + Vite frontend
-- Professional medical UI
-- Fast prediction workflow
+✅ Retinal Disease Detection  
+✅ AI-Based Image Analysis  
+✅ CNN Deep Learning Model  
+✅ Retinal Heatmap Visualization  
+✅ Medical Analysis Report  
+✅ Interactive Dashboard UI  
+✅ Image Upload & Prediction  
+✅ Flask REST API Backend  
+✅ Responsive Modern Frontend  
 
 ---
 
@@ -45,66 +49,140 @@ EyeDeep-Net/
 │   ├── requirements.txt
 │   ├── model/
 │   ├── static/
-│   └── templates/
+│   ├── templates/
+│   └── Dataset/
 │
 ├── frontend/
+│   ├── components/
+│   ├── services/
 │   ├── App.tsx
 │   ├── package.json
-│   ├── components/
-│   └── services/
+│   └── vite.config.ts
 │
 └── README.md
-⚙️ Installation
-1️⃣ Clone Repository
+```
+
+---
+
+# ⚙️ Installation
+
+## 1️⃣ Clone Repository
+
+```bash
 git clone https://github.com/Ramakrishna35543/EyeDeep-Net.git
-▶️ Backend Setup
+```
+
+---
+
+# ▶️ Backend Setup
+
+```bash
 cd backend
 pip install -r requirements.txt
 python app.py
+```
 
 Backend runs on:
 
+```bash
 http://127.0.0.1:5000
-▶️ Frontend Setup
+```
+
+---
+
+# ▶️ Frontend Setup
+
+```bash
 cd frontend
 npm install
 npm run dev
+```
 
 Frontend runs on:
 
+```bash
 http://localhost:5173
-🧠 Deep Learning Model
+```
 
-The project uses Convolutional Neural Networks (CNNs) for retinal disease classification.
+---
 
-Supported Features
-Feature extraction
-Image preprocessing
-Multi-class prediction
-Disease severity analysis
-📸 Screenshots
-Home Page
+# 🧠 Deep Learning Model
 
-(Add Screenshot Here)
+The project uses Convolutional Neural Networks (CNNs) for retinal disease classification and image analysis.
 
-Prediction Page
+### Model Features
+- Image preprocessing
+- Disease prediction
+- Heatmap generation
+- CNN feature extraction
+- Multi-class classification
 
-(Add Screenshot Here)
+---
 
-Results Page
+# 📸 Screenshots
 
-(Add Screenshot Here)
+## 🏠 Home Dashboard
 
-📌 Future Improvements
-Cloud deployment
-Real-time prediction
-Doctor dashboard
-PDF medical reports
-Authentication system
-👨‍💻 Author
+AI-powered retinal disease detection dashboard.
 
-CH Ramakrishna
+<img width="100%" alt="Home Dashboard" src="https://github.com/user-attachments/assets/home-dashboard"/>
+
+---
+
+## 🔍 Prediction Page
+
+Upload retinal images and generate predictions.
+
+<img width="100%" alt="Prediction Page" src="https://github.com/user-attachments/assets/prediction-page"/>
+
+---
+
+## 📊 Analysis Report
+
+Detailed AI-generated medical analysis report.
+
+<img width="100%" alt="Analysis Report" src="https://github.com/user-attachments/assets/analysis-report"/>
+
+---
+
+## 🧠 AI Heatmap Visualization
+
+Visual explanation heatmap showing AI attention regions.
+
+<img width="100%" alt="Heatmap" src="https://github.com/user-attachments/assets/heatmap-view"/>
+
+---
+
+## ⚡ Processing Screen
+
+Neural network processing and initialization screen.
+
+<img width="100%" alt="Processing" src="https://github.com/user-attachments/assets/processing-screen"/>
+
+---
+
+# 📌 Future Improvements
+
+- Cloud deployment
+- Doctor dashboard
+- Authentication system
+- PDF medical reports
+- Real-time prediction API
+- Advanced explainable AI visualizations
+
+---
+
+# 👨‍💻 Author
+
+## CH Ramakrishna
+
 MCA Student | AI & Full Stack Developer
 
-GitHub:
+### GitHub
 https://github.com/Ramakrishna35543
+
+---
+
+# ⭐ Support
+
+If you like this project, give it a ⭐ on GitHub.
